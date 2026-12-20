@@ -1,0 +1,12 @@
+NUMERIA Android — proyek peluncur
+
+Ini bukan APK siap instal. Proyek ini membuka web app NUMERIA di browser untuk login Google. Internet dan izin akses tetap diperlukan. URL sudah terpasang.
+
+Membuat APK dengan GitHub Actions:
+1. Buat repository baru khusus proyek Android. Unggah ISI folder ini ke akar repository, termasuk folder .github (jika unggahan browser tidak mendukung folder tersembunyi, buat file .github/workflows/build.yml melalui Add file > Create new file dan salin isinya).
+2. Buka Actions > Build NUMERIA APK > Run workflow, pilih branch utama dan jalankan. Jika diminta, aktifkan Actions sesuai kebijakan akun.
+3. Setelah berhasil (tanda hijau), buka hasil run > Artifacts > NUMERIA-Android-APK. Unduh ZIP, ekstrak untuk mendapatkan app-debug.apk.
+4. APK debug ditujukan untuk uji coba. Android mungkin meminta izin instalasi dari sumber tersebut. Instal hanya jika Anda mempercayai sumbernya. Jangan nonaktifkan perlindungan perangkat.
+5. Uji tombol Buka NUMERIA dan login dengan akun guru yang memiliki akses. Hak akses diatur di deployment Apps Script, bukan oleh APK.
+
+Untuk distribusi resmi, buat APK release bertanda tangan dengan kunci milik Anda dan simpan kuncinya dengan aman. APK debug dari build terpisah bisa memakai kunci berbeda sehingga pembaruan tidak selalu dapat dipasang di atas versi lama. Jangan unggah API key atau data siswa ke repository.
